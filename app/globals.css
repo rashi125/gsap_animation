@@ -1,5 +1,14 @@
 @import "tailwindcss";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+canvas, div {
+  /* GPU acceleration for smooth motion */
+  will-change: transform, opacity;
+}
 :root {
   --background: #ffffff;
   --foreground: #171717;
